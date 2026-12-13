@@ -1,0 +1,33 @@
+{
+  "title": "Collaborate",
+  "description": "Partner with AIGAL Research Foundation: research collaborations, funding, CSR partnerships, volunteering and internships.",
+  "blocks": [
+    { "type": "page-header", "intro": "We work best with others. Here is how universities, agencies, companies and individuals can work with AIGAL." },
+    { "type": "features", "title": "Ways to work with us",
+      "items": [
+        { "icon": "school", "title": "Academic collaborations", "text": "Joint research, co-supervised students and shared publications with universities and institutes." },
+        { "icon": "handshake", "title": "Institutional partnerships", "text": "Longer-term programs with government agencies and research organisations." },
+        { "icon": "docs", "title": "Research proposals", "text": "Co-develop proposals for national and international research funding." },
+        { "icon": "fund", "title": "Funding and grants", "text": "Support a project, a dataset or a fellowship through a grant or donation." },
+        { "icon": "globe", "title": "Corporate and CSR partnerships", "text": "Support climate and environmental research through your CSR programme." },
+        { "icon": "people", "title": "Researcher and expert network", "text": "Join our network of scientists and practitioners who review, advise and collaborate." },
+        { "icon": "book", "title": "Internships", "text": "Students can join our projects as interns.", "url": "programs.html#opportunities" },
+        { "icon": "mail", "title": "Volunteering", "text": "Help with science communication, design, outreach or events.", "url": "programs.html#opportunities" }
+      ] },
+    { "type": "steps", "title": "How a collaboration starts", "tint": true,
+      "items": [
+        { "title": "Get in touch", "text": "Send us a short note about your organisation and your idea." },
+        { "title": "First conversation", "text": "We meet to understand goals, data and timelines." },
+        { "title": "Agree the scope", "text": "We write a short plan with roles, outputs and responsibilities." },
+        { "title": "Start the work", "text": "We begin, with regular check-ins and shared results." }
+      ] },
+    { "type": "faq", "title": "Questions from partners",
+      "items": [
+        { "q": "Is AIGAL a registered not-for-profit?", "a": "Yes. AIGAL Research Foundation is a Section 8 company under the Companies Act, 2013. See our [institutional information](transparency.html)." },
+        { "q": "Can AIGAL receive CSR funding?", "a": "Eligibility for CSR funding depends on registrations that are in progress. We will list them on the [institutional information](transparency.html) page once confirmed." },
+        { "q": "Who owns the results of a joint project?", "a": "We agree this at the start of each collaboration. Our default is open publication with shared credit." }
+      ] },
+    { "type": "cta", "title": "Start a conversation", "text": "Tell us about your idea. We reply to every message.",
+      "buttons": [{ "label": "Contact us", "url": "contact.html" }] }
+  ]
+}

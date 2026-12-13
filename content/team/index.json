@@ -1,0 +1,29 @@
+{
+  "groups": [
+    { "id": "board", "title": "Board of Directors", "text": "The directors are responsible for AIGAL's governance, legal compliance and long-term direction." },
+    { "id": "leadership", "title": "Leadership team", "text": "Leads AIGAL's day-to-day work, research strategy and technology." },
+    { "id": "research", "title": "Research and technical team", "text": "Scientists and engineers working on AIGAL's projects." },
+    { "id": "advisors", "title": "Advisors", "text": "Scientific and technical experts who guide our research.", "empty": "Our advisory group is being formed. If you would like to advise AIGAL, please contact us." },
+    { "id": "members", "title": "Members, fellows and interns", "text": "Students and early-career researchers learning and working with us." }
+  ],
+  "items": [
+    { "id": "manashi-nath", "order": 1, "group": "board", "title": "Manashi Nath", "role": "Director",
+      "summary": "Founding director of AIGAL Research Foundation.", "since": "2025", "photo": "",
+      "expertise": ["To be added"], "links": [] },
+    { "id": "viivek-kalita", "order": 2, "group": "board", "title": "Viivek Kalita", "role": "Director",
+      "summary": "Founding director of AIGAL Research Foundation.", "since": "2025", "photo": "",
+      "expertise": ["To be added"], "links": [] },
+    { "id": "cto", "order": 10, "group": "leadership", "title": "Name to be added", "role": "Chief Technology Officer",
+      "summary": "Sample profile. Leads AIGAL's data platforms, software and AI systems.", "expertise": ["Machine learning", "Cloud computing"] },
+    { "id": "head-of-research", "order": 11, "group": "leadership", "title": "Name to be added", "role": "Head of Research",
+      "summary": "Sample profile. Coordinates AIGAL's research areas and scientific quality.", "expertise": ["Climate science", "Remote sensing"] },
+    { "id": "research-scientist", "order": 20, "group": "research", "title": "Name to be added", "role": "Research Scientist, Remote Sensing",
+      "summary": "Sample profile.", "expertise": ["Satellite image analysis", "Change detection"] },
+    { "id": "data-scientist", "order": 21, "group": "research", "title": "Name to be added", "role": "Data Scientist",
+      "summary": "Sample profile.", "expertise": ["Deep learning", "Python"] },
+    { "id": "gis-specialist", "order": 22, "group": "research", "title": "Name to be added", "role": "GIS Specialist",
+      "summary": "Sample profile.", "expertise": ["GIS", "Cartography"] },
+    { "id": "research-intern", "order": 30, "group": "members", "title": "Name to be added", "role": "Research Intern",
+      "summary": "Sample profile.", "expertise": ["Remote sensing"] }
+  ]
+}

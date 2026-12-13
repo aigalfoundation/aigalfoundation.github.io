@@ -1,0 +1,38 @@
+{
+  "title": "About AIGAL",
+  "description": "Who we are, where our name comes from, and what AIGAL Research Foundation works to achieve.",
+  "blocks": [
+    { "type": "page-header", "intro": "AIGAL Research Foundation is a not-for-profit research organisation in India working at the meeting point of environmental science, Earth observation and artificial intelligence." },
+    { "type": "prose", "title": "Who we are", "layout": "split", "file": "content/pages/about.md" },
+    { "type": "prose", "title": "Our story", "anchor": "story", "layout": "split", "file": "content/pages/story.md", "tint": true },
+    { "type": "pillars", "title": "Vision and mission",
+      "items": [
+        { "icon": "globe", "title": "Vision", "text": "A world where every community can see, understand and prepare for environmental change." },
+        { "icon": "satellite", "title": "Mission", "text": "To advance climate and environmental science with AI and Earth observation, and to make the results open, useful and fair." }
+      ] },
+    { "type": "features", "title": "Objectives", "intro": "What we have set out to do.",
+      "items": [
+        { "icon": "climate", "title": "Advance research", "text": "Carry out high-quality research on climate, environment and sustainability." },
+        { "icon": "ai", "title": "Develop responsible AI", "text": "Build transparent AI and data-science methods for environmental problems." },
+        { "icon": "data", "title": "Open up data", "text": "Create and share open datasets, models and tools." },
+        { "icon": "school", "title": "Build skills", "text": "Train students, researchers and professionals in Earth observation and data science." },
+        { "icon": "policy", "title": "Inform decisions", "text": "Provide evidence for climate adaptation, resource management and policy." },
+        { "icon": "handshake", "title": "Collaborate", "text": "Work with academic, public and civil-society partners in India and abroad." }
+      ] },
+    { "type": "steps", "title": "How our research works", "intro": "Every project follows the same path from observation to shared knowledge.", "tint": true,
+      "items": [
+        { "title": "Observe", "text": "Collect satellite imagery, climate records and field observations." },
+        { "title": "Model", "text": "Analyse the data with physical models, statistics and machine learning." },
+        { "title": "Verify", "text": "Check results against independent data and report the uncertainty." },
+        { "title": "Share", "text": "Publish findings, data and code openly, in forms people can use." }
+      ] },
+    { "type": "collection", "collection": "team", "where": { "group": "board" }, "layout": "people",
+      "title": "Governance",
+      "intro": "AIGAL is governed by its Board of Directors under the Companies Act, 2013.",
+      "more": { "label": "Meet the full team", "url": "team.html" } },
+    { "type": "facts", "source": "legal", "title": "Institutional information", "tint": true,
+      "note": "Registration documents and policies are on the [institutional information](transparency.html) page." },
+    { "type": "cta", "title": "Want to know more?", "text": "We are happy to talk about our work, our plans and how you can be part of them.",
+      "buttons": [{ "label": "Contact us", "url": "contact.html" }, { "label": "Ways to collaborate", "url": "collaborate.html" }] }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Knowledge Hub",
+  "description": "Publications, reports, policy briefs, case studies, news and learning resources from AIGAL.",
+  "blocks": [
+    { "type": "page-header", "intro": "Research articles, reports, policy briefs, case studies, news and learning resources in one place." },
+    { "type": "collection", "collection": "knowledge", "layout": "entries", "filters": true }
+  ]
+}

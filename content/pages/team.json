@@ -1,0 +1,10 @@
+{
+  "title": "Team and governance",
+  "description": "The directors, leadership, researchers and advisors of AIGAL Research Foundation.",
+  "blocks": [
+    { "type": "page-header", "parent": { "title": "About", "url": "about.html" }, "intro": "The people who govern, lead and carry out AIGAL's work." },
+    { "type": "collection", "collection": "team", "layout": "people", "groupBy": "group" },
+    { "type": "cta", "title": "Join us", "text": "We are building our team of researchers, engineers, advisors and interns.",
+      "buttons": [{ "label": "See open opportunities", "url": "programs.html#opportunities" }, { "label": "Become an advisor", "url": "contact.html" }] }
+  ]
+}

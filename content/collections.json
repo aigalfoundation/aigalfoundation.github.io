@@ -1,0 +1,124 @@
+{
+  "research": {
+    "label": "Research areas", "singular": "Research area",
+    "index": "content/research/index.json", "folder": "content/research/", "listPage": "research.html",
+    "layout": "rows", "sort": "order", "search": true,
+    "meta": [
+      { "key": "lead", "label": "Area lead" },
+      { "key": "methods", "label": "Key methods" }
+    ],
+    "related": [
+      { "collection": "projects", "key": "domain", "title": "Projects in this area" },
+      { "collection": "knowledge", "key": "domain", "title": "Publications and outputs" },
+      { "collection": "catalogue", "key": "domain", "title": "Datasets and tools" }
+    ]
+  },
+  "projects": {
+    "label": "Projects", "singular": "Project",
+    "index": "content/projects/index.json", "folder": "content/projects/", "listPage": "projects.html",
+    "layout": "covers", "sort": "-start", "search": true,
+    "meta": [
+      { "key": "code", "label": "Project ID" },
+      { "key": "status", "label": "Status", "format": "status" },
+      { "key": "domain", "label": "Research area", "ref": "research" },
+      { "key": "start", "label": "Start", "format": "date" },
+      { "key": "end", "label": "End", "format": "date" },
+      { "key": "region", "label": "Study region" },
+      { "key": "dataSources", "label": "Data sources" },
+      { "key": "partners", "label": "Partners" },
+      { "key": "funding", "label": "Funding" }
+    ],
+    "filters": [
+      { "key": "status", "label": "Status" },
+      { "key": "domain", "label": "Research area", "ref": "research" }
+    ],
+    "related": [
+      { "collection": "knowledge", "key": "project", "title": "Outputs from this project" }
+    ]
+  },
+  "knowledge": {
+    "label": "Knowledge Hub", "singular": "Publication",
+    "index": "content/knowledge/index.json", "folder": "content/knowledge/", "listPage": "knowledge.html",
+    "layout": "entries", "sort": "-date", "search": true,
+    "meta": [
+      { "key": "type", "label": "Type" },
+      { "key": "date", "label": "Published", "format": "date" },
+      { "key": "authors", "label": "Authors" },
+      { "key": "domain", "label": "Research area", "ref": "research" },
+      { "key": "project", "label": "Project", "ref": "projects" },
+      { "key": "venue", "label": "Published in" },
+      { "key": "doi", "label": "DOI" },
+      { "key": "licence", "label": "Licence" }
+    ],
+    "filters": [
+      { "key": "type", "label": "Type" },
+      { "key": "year", "label": "Year" },
+      { "key": "domain", "label": "Research area", "ref": "research" }
+    ]
+  },
+  "catalogue": {
+    "label": "Data & Technology", "singular": "Resource",
+    "index": "content/catalogue/index.json", "folder": "content/catalogue/", "listPage": "data.html",
+    "layout": "tiles", "sort": "order", "search": true,
+    "meta": [
+      { "key": "kind", "label": "Resource type" },
+      { "key": "status", "label": "Availability", "format": "status" },
+      { "key": "domain", "label": "Research area", "ref": "research" },
+      { "key": "coverage", "label": "Coverage" },
+      { "key": "resolution", "label": "Resolution" },
+      { "key": "format", "label": "Format" },
+      { "key": "licence", "label": "Licence" },
+      { "key": "updated", "label": "Last updated", "format": "date" }
+    ],
+    "filters": [
+      { "key": "kind", "label": "Type" },
+      { "key": "status", "label": "Availability" },
+      { "key": "domain", "label": "Research area", "ref": "research" }
+    ]
+  },
+  "team": {
+    "label": "Team", "singular": "Person",
+    "index": "content/team/index.json", "folder": "content/team/", "listPage": "team.html",
+    "layout": "people", "sort": "order", "search": true,
+    "meta": [
+      { "key": "role", "label": "Role" },
+      { "key": "affiliation", "label": "Affiliation" },
+      { "key": "expertise", "label": "Expertise" },
+      { "key": "since", "label": "With AIGAL since" },
+      { "key": "email", "label": "Email", "format": "email" }
+    ]
+  },
+  "programs": {
+    "label": "Programs", "singular": "Program",
+    "index": "content/programs/index.json", "folder": "content/programs/", "listPage": "programs.html",
+    "layout": "rows", "sort": "order", "search": true,
+    "meta": [
+      { "key": "audience", "label": "Who it is for" },
+      { "key": "format", "label": "Format" },
+      { "key": "duration", "label": "Duration" },
+      { "key": "status", "label": "Status", "format": "status" }
+    ]
+  },
+  "opportunities": {
+    "label": "Opportunities", "singular": "Opportunity",
+    "index": "content/opportunities/index.json", "folder": "content/opportunities/", "listPage": "programs.html#opportunities",
+    "layout": "entries", "sort": "-date", "search": true,
+    "meta": [
+      { "key": "type", "label": "Type" },
+      { "key": "status", "label": "Status", "format": "status" },
+      { "key": "date", "label": "Posted", "format": "date" },
+      { "key": "deadline", "label": "Apply by", "format": "date" },
+      { "key": "location", "label": "Location" },
+      { "key": "duration", "label": "Duration" },
+      { "key": "stipend", "label": "Stipend" }
+    ]
+  },
+  "policies": {
+    "label": "Policies", "singular": "Policy",
+    "index": "content/policies/index.json", "folder": "content/policies/", "listPage": "transparency.html#policies",
+    "layout": "rows", "sort": "order", "search": false,
+    "meta": [
+      { "key": "updated", "label": "Last updated", "format": "date" }
+    ]
+  }
+}

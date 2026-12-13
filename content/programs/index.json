@@ -1,0 +1,22 @@
+{
+  "items": [
+    { "id": "workshops", "order": 1, "icon": "school", "title": "Training and workshops",
+      "summary": "Hands-on workshops on satellite imagery, GIS, Python and machine learning for environmental data.",
+      "audience": "Students, researchers and professionals", "format": "In person and online", "duration": "1–5 days", "status": "Planned" },
+    { "id": "internships", "order": 2, "icon": "people", "title": "Student internships",
+      "summary": "Work on a real AIGAL project with mentoring from our researchers.",
+      "audience": "Undergraduate and postgraduate students", "format": "Remote or in person", "duration": "2–6 months", "status": "Open" },
+    { "id": "fellowships", "order": 3, "icon": "book", "title": "Research fellowships",
+      "summary": "Support for early-career researchers to lead a focused study within one of our research areas.",
+      "audience": "Early-career researchers", "duration": "6–12 months", "status": "Planned" },
+    { "id": "student-projects", "order": 4, "icon": "code", "title": "Student research projects",
+      "summary": "Supervision and data support for master's and PhD students working on related topics.",
+      "audience": "Master's and PhD students", "status": "Planned" },
+    { "id": "community-education", "order": 5, "icon": "globe", "title": "Community environmental education",
+      "summary": "Talks and activities that explain climate and environmental change in local languages.",
+      "audience": "Schools, colleges and community groups", "status": "Planned" },
+    { "id": "capacity-building", "order": 6, "icon": "handshake", "title": "Capacity building for organisations",
+      "summary": "Training for NGOs and government teams who want to use Earth observation data in their work.",
+      "audience": "NGOs and public agencies", "status": "Planned" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Contact",
+  "description": "Contact AIGAL Research Foundation.",
+  "blocks": [
+    { "type": "page-header", "intro": "Questions, ideas for collaboration, media requests or applications. We read every message." },
+    { "type": "contact", "title": "Get in touch",
+      "intro": "Email us directly or use the form. We usually reply within a few working days.",
+      "topics": ["General enquiry", "Research collaboration", "Partnership or funding", "Internship or fellowship", "Data request", "Media"],
+      "formNote": "We use your details only to reply to your message. See our [privacy policy](item.html?c=policies&id=privacy)." }
+  ]
+}

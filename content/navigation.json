@@ -1,0 +1,43 @@
+{
+  "main": [
+    { "title": "About", "children": [
+      { "title": "About AIGAL", "url": "about.html" },
+      { "title": "Our story", "url": "about.html#story" },
+      { "title": "Team and governance", "url": "team.html" },
+      { "title": "Institutional information", "url": "transparency.html" }
+    ]},
+    { "title": "Research", "url": "research.html" },
+    { "title": "Projects", "url": "projects.html" },
+    { "title": "Knowledge Hub", "url": "knowledge.html" },
+    { "title": "Data & Technology", "url": "data.html" },
+    { "title": "Programs", "url": "programs.html" },
+    { "title": "Collaborate", "url": "collaborate.html" },
+    { "title": "Contact", "url": "contact.html" }
+  ],
+  "footer": [
+    { "title": "Organisation", "links": [
+      { "title": "About AIGAL", "url": "about.html" },
+      { "title": "Team and governance", "url": "team.html" },
+      { "title": "Institutional information", "url": "transparency.html" },
+      { "title": "Contact", "url": "contact.html" }
+    ]},
+    { "title": "Work", "links": [
+      { "title": "Research areas", "url": "research.html" },
+      { "title": "Projects", "url": "projects.html" },
+      { "title": "Knowledge Hub", "url": "knowledge.html" },
+      { "title": "Data & Technology", "url": "data.html" }
+    ]},
+    { "title": "Get involved", "links": [
+      { "title": "Programs and training", "url": "programs.html" },
+      { "title": "Internships and fellowships", "url": "programs.html#opportunities" },
+      { "title": "Partner with us", "url": "collaborate.html" },
+      { "title": "Search", "url": "search.html" }
+    ]},
+    { "title": "Policies", "links": [
+      { "title": "Privacy policy", "url": "item.html?c=policies&id=privacy" },
+      { "title": "Terms of use", "url": "item.html?c=policies&id=terms" },
+      { "title": "Data usage policy", "url": "item.html?c=policies&id=data-usage" },
+      { "title": "All policies", "url": "transparency.html#policies" }
+    ]}
+  ]
+}

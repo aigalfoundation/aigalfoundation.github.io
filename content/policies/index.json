@@ -1,0 +1,11 @@
+{
+  "items": [
+    { "id": "privacy", "order": 1, "icon": "shield", "title": "Privacy policy", "summary": "What personal information we collect through this website and how we use it.", "updated": "2026-12-12" },
+    { "id": "terms", "order": 2, "icon": "docs", "title": "Terms of use", "summary": "The rules for using this website and its content.", "updated": "2026-12-12" },
+    { "id": "disclaimer", "order": 3, "icon": "docs", "title": "Disclaimer", "summary": "The limits of the information published on this website.", "updated": "2026-12-12" },
+    { "id": "copyright", "order": 4, "icon": "book", "title": "Copyright and licensing", "summary": "Who owns the content on this website and how you may reuse it.", "updated": "2026-12-12" },
+    { "id": "data-usage", "order": 5, "icon": "data", "title": "Data usage policy", "summary": "Sources, licences, attribution and appropriate use of AIGAL datasets.", "updated": "2026-12-12" },
+    { "id": "accessibility", "order": 6, "icon": "people", "title": "Accessibility statement", "summary": "How we make this website usable for everyone, and how to report a problem.", "updated": "2026-12-12" },
+    { "id": "ai-research-disclaimer", "order": 7, "icon": "ai", "title": "AI and research disclaimer", "summary": "How to interpret model outputs, predictions and research findings.", "updated": "2026-12-12" }
+  ]
+}

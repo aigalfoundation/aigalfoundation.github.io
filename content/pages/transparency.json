@@ -1,0 +1,18 @@
+{
+  "title": "Institutional information",
+  "description": "Registration details, governance documents, reports and policies of AIGAL Research Foundation.",
+  "blocks": [
+    { "type": "page-header", "parent": { "title": "About", "url": "about.html" }, "intro": "Registration details, governance documents, annual reports and website policies." },
+    { "type": "facts", "source": "legal", "title": "Registration", "intro": "Details as recorded on the Certificate of Incorporation." },
+    { "type": "documents", "title": "Documents", "intro": "Documents will be added here as they are approved for publication.", "tint": true,
+      "items": [
+        { "title": "Certificate of Incorporation", "year": "2025", "pending": "To be added" },
+        { "title": "Memorandum of Association", "pending": "To be added" },
+        { "title": "Articles of Association", "pending": "To be added" },
+        { "title": "Annual report 2025–26", "pending": "After the financial year closes" },
+        { "title": "Audited financial statements 2025–26", "pending": "After the audit" },
+        { "title": "CSR registration (Form CSR-1)", "note": "If applicable", "pending": "To be confirmed" }
+      ] },
+    { "type": "collection", "collection": "policies", "layout": "rows", "anchor": "policies", "title": "Website policies" }
+  ]
+}

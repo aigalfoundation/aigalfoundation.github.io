@@ -1,0 +1,39 @@
+{
+  "name": "AIGAL Research Foundation",
+  "shortName": "AIGAL",
+  "nameLine2": "Research Foundation",
+  "tagline": "Science for Earth. Innovation for Humanity.",
+  "description": "AIGAL Research Foundation is a not-for-profit research organisation in India that uses artificial intelligence, remote sensing and data science to understand climate and environmental change.",
+  "notice": {
+    "enabled": true,
+    "text": "Preview website: projects, publications and most team profiles are sample content and will be replaced."
+  },
+  "contact": {
+    "email": "aigal.foundation@gmail.com",
+    "phone": "",
+    "address": "Registered office: full address to be added, Assam, India",
+    "formEndpoint": ""
+  },
+  "social": [
+    { "label": "LinkedIn", "icon": "linkedin", "url": "" },
+    { "label": "GitHub", "icon": "github", "url": "" },
+    { "label": "X (Twitter)", "icon": "x", "url": "" },
+    { "label": "YouTube", "icon": "youtube", "url": "" },
+    { "label": "Instagram", "icon": "instagram", "url": "" },
+    { "label": "Facebook", "icon": "facebook", "url": "" }
+  ],
+  "legal": {
+    "footer": "AIGAL Research Foundation is a not-for-profit company incorporated in India under Section 8 of the Companies Act, 2013. CIN U72200AS2025NPL029219.",
+    "facts": [
+      { "label": "Legal name", "value": "AIGAL Research Foundation" },
+      { "label": "Type of organisation", "value": "Not-for-profit company under Section 8 of the Companies Act, 2013" },
+      { "label": "Company category", "value": "Company limited by shares" },
+      { "label": "Corporate Identity Number (CIN)", "value": "U72200AS2025NPL029219" },
+      { "label": "Date of incorporation", "value": "8 November 2025" },
+      { "label": "State of registration", "value": "Assam, India" },
+      { "label": "Directors", "value": "Manashi Nath, Viivek Kalita" },
+      { "label": "Registered office", "value": "Full address to be added" },
+      { "label": "Official email", "value": "[aigal.foundation@gmail.com](mailto:aigal.foundation@gmail.com)" }
+    ]
+  }
+}

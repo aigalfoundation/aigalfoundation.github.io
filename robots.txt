@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aigal.org/sitemap.xml

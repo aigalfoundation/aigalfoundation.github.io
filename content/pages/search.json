@@ -1,0 +1,8 @@
+{
+  "title": "Search",
+  "description": "Search the AIGAL website.",
+  "blocks": [
+    { "type": "page-header", "intro": "Find projects, research areas, publications, people and programs." },
+    { "type": "search" }
+  ]
+}

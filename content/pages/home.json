@@ -1,0 +1,51 @@
+{
+  "title": "AIGAL Research Foundation",
+  "description": "AIGAL Research Foundation uses artificial intelligence, remote sensing and data science to understand climate and environmental change in India.",
+  "blocks": [
+    { "type": "hero",
+      "tagline": "Science for Earth. Innovation for Humanity.",
+      "title": "An eagle's-eye view of a changing planet",
+      "text": "We use artificial intelligence, satellite imagery and data science to understand climate and environmental change, and we share what we learn openly.",
+      "image": "assets/img/hero-brahmaputra.jpg",
+      "imageAlt": "Illustration of braided river channels, sandbars, farmland and forest seen from above",
+      "buttons": [
+        { "label": "Explore our research", "url": "research.html" },
+        { "label": "Work with us", "url": "collaborate.html" }
+      ],
+      "caption": { "title": "Brahmaputra valley, 26.2° N 91.7° E", "text": "Illustration of braided river channels as a satellite would see them." }
+    },
+    { "type": "statement",
+      "text": "AIGAL is a not-for-profit research foundation from Assam. We turn Earth data into evidence that communities, scientists and decision-makers can trust.",
+      "file": "content/pages/home-intro.md" },
+    { "type": "pillars",
+      "items": [
+        { "icon": "globe", "title": "Vision", "text": "A world where every community can see, understand and prepare for environmental change." },
+        { "icon": "satellite", "title": "Mission", "text": "To advance climate and environmental science with AI and Earth observation, and to make the results open, useful and fair." },
+        { "icon": "people", "title": "Approach", "text": "Rigorous science, open data and code, and close work with the people who use our results." }
+      ]
+    },
+    { "type": "collection", "collection": "research", "layout": "rows",
+      "title": "Research areas",
+      "intro": "Six connected areas, each combining domain science with data and AI.",
+      "more": { "label": "All research areas", "url": "research.html" } },
+    { "type": "collection", "collection": "projects", "layout": "covers", "featured": true, "where": { "featured": true }, "sort": "code", "limit": 3, "tint": true,
+      "title": "Projects",
+      "intro": "From the braided channels of the Brahmaputra to the heat of a growing city.",
+      "more": { "label": "See all projects", "url": "projects.html" } },
+    { "type": "collection", "collection": "knowledge", "layout": "entries", "limit": 4,
+      "title": "Latest from the Knowledge Hub",
+      "intro": "News, publications, reports and learning resources.",
+      "more": { "label": "Visit the Knowledge Hub", "url": "knowledge.html" } },
+    { "type": "collection", "collection": "catalogue", "layout": "tiles", "limit": 4,
+      "title": "Data and tools",
+      "intro": "Open datasets, AI models and software we are building for researchers and planners.",
+      "more": { "label": "Browse Data & Technology", "url": "data.html" } },
+    { "type": "cta",
+      "title": "Let's work on this together",
+      "text": "We welcome universities, research institutes, public agencies, NGOs and CSR partners who share our goals.",
+      "buttons": [
+        { "label": "Ways to collaborate", "url": "collaborate.html" },
+        { "label": "Contact us", "url": "contact.html" }
+      ] }
+  ]
+}

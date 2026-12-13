@@ -1,0 +1,17 @@
+{
+  "title": "Programs",
+  "description": "Training, internships, fellowships and outreach programs at AIGAL Research Foundation.",
+  "blocks": [
+    { "type": "page-header", "intro": "Training, internships, fellowships and outreach for students, researchers, professionals and communities." },
+    { "type": "collection", "collection": "programs", "layout": "rows" },
+    { "type": "collection", "collection": "opportunities", "layout": "entries", "anchor": "opportunities", "tint": true,
+      "title": "Open opportunities", "intro": "Current calls for internships, fellowships and volunteers.", "empty": "There are no open calls right now. Check back soon." },
+    { "type": "faq", "title": "Common questions",
+      "items": [
+        { "q": "Do I need experience with satellite data to apply?", "a": "No. We look for curiosity and a willingness to learn. Mentors help you get started." },
+        { "q": "Can I work remotely?", "a": "Most internships can be done remotely. Some field-based work needs you to be in Assam." },
+        { "q": "Are internships paid?", "a": "Stipends depend on funding for each project. Each listing states whether a stipend is offered." },
+        { "q": "Can my university partner with AIGAL for student projects?", "a": "Yes. See [Collaborate](collaborate.html) or write to us." }
+      ] }
+  ]
+}

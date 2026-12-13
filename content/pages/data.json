@@ -1,0 +1,18 @@
+{
+  "title": "Data & Technology",
+  "description": "Open datasets, AI models, software, maps and dashboards from AIGAL Research Foundation.",
+  "blocks": [
+    { "type": "page-header", "intro": "Open datasets, AI models, software, maps and dashboards. Many are still being built; each entry shows its availability." },
+    { "type": "collection", "collection": "catalogue", "layout": "tiles", "filters": true },
+    { "type": "features", "title": "Our principles for data and models", "tint": true,
+      "items": [
+        { "icon": "globe", "title": "Open by default", "text": "We share data and code openly unless there is a clear reason not to." },
+        { "icon": "docs", "title": "Documented", "text": "Every dataset has metadata, methods and a licence. Every model has a model card." },
+        { "icon": "shield", "title": "Honest about limits", "text": "We state accuracy, uncertainty and the situations where a resource should not be used." },
+        { "icon": "fund", "title": "Free to use", "text": "Our public resources are free for research, education and public-interest work." }
+      ],
+      "more": { "label": "Read the data usage policy", "url": "item.html?c=policies&id=data-usage" } },
+    { "type": "cta", "title": "Need data for your work?", "text": "Tell us what you are working on. We may be able to share data or build something together.",
+      "buttons": [{ "label": "Contact the data team", "url": "contact.html" }] }
+  ]
+}

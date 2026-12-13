@@ -1,0 +1,18 @@
+{
+  "items": [
+    { "id": "internship-remote-sensing-2027", "type": "Internship", "status": "Open", "date": "2026-12-01", "deadline": "2027-01-31",
+      "title": "Remote sensing research internship (2027)",
+      "summary": "Sample listing. Help map river and land-cover change using Sentinel-2 imagery.",
+      "location": "Remote / Guwahati", "duration": "3–6 months", "stipend": "To be confirmed",
+      "cta": { "label": "Apply by email", "url": "mailto:aigal.foundation@gmail.com?subject=Internship%20application" } },
+    { "id": "volunteer-science-communication", "type": "Volunteer", "status": "Open", "date": "2026-11-20",
+      "title": "Volunteer: science communication",
+      "summary": "Sample listing. Help turn research into short articles, graphics and talks for students.",
+      "location": "Remote", "duration": "Flexible",
+      "cta": { "label": "Get in touch", "url": "contact.html" } },
+    { "id": "fellowship-call-2027", "type": "Fellowship", "status": "Coming soon", "date": "2026-11-10",
+      "title": "Early-career research fellowship 2027",
+      "summary": "Sample listing. Details of our first fellowship call will be announced here.",
+      "location": "To be confirmed" }
+  ]
+}

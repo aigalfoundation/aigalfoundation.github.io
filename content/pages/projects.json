@@ -1,0 +1,8 @@
+{
+  "title": "Projects",
+  "description": "Ongoing, planned and completed research projects at AIGAL Research Foundation.",
+  "blocks": [
+    { "type": "page-header", "intro": "Ongoing, planned and completed projects. Filter by status or research area." },
+    { "type": "collection", "collection": "projects", "layout": "covers", "filters": true }
+  ]
+}

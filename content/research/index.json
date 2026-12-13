@@ -1,0 +1,22 @@
+{
+  "items": [
+    { "id": "climate-science", "order": 1, "icon": "climate", "title": "Climate science and climate change",
+      "summary": "How the climate of India's river basins and mountains is changing, and what that means for extremes, risk and adaptation.",
+      "lead": "To be announced", "methods": ["Climate model analysis", "Extreme-event statistics", "Downscaling"], "tags": ["climate", "extremes", "adaptation"] },
+    { "id": "artificial-intelligence", "order": 2, "icon": "ai", "title": "Artificial intelligence and data science",
+      "summary": "Machine learning built for Earth data: physics-aware models, honest uncertainty and predictions people can check.",
+      "lead": "To be announced", "methods": ["Deep learning", "Physics-informed ML", "Uncertainty quantification"], "tags": ["machine learning", "AI", "deep learning"] },
+    { "id": "remote-sensing", "order": 3, "icon": "satellite", "title": "Remote sensing and Earth observation",
+      "summary": "Reading satellite imagery to map land cover, track change and monitor rivers, forests and cities over time.",
+      "lead": "To be announced", "methods": ["Optical and SAR imagery", "Change detection", "Land-cover mapping"], "tags": ["satellite", "Sentinel", "Landsat", "GIS"] },
+    { "id": "environmental-modelling", "order": 4, "icon": "model", "title": "Environmental modelling and analytics",
+      "summary": "Models of urban heat, air quality, hydrology and land-surface processes that turn data into evidence about risk.",
+      "lead": "To be announced", "methods": ["Hydrological modelling", "Air-quality analysis", "Risk assessment"], "tags": ["hydrology", "urban heat", "air quality"] },
+    { "id": "agriculture", "order": 5, "icon": "agriculture", "title": "Sustainable agriculture and food systems",
+      "summary": "Crop monitoring, yield estimation and soil insight for farmers and planners facing a less predictable climate.",
+      "lead": "To be announced", "methods": ["Crop classification", "Yield modelling", "Soil and moisture indices"], "tags": ["agriculture", "crops", "food security"] },
+    { "id": "sustainable-development", "order": 6, "icon": "policy", "title": "Sustainable development and environmental policy",
+      "summary": "Turning research into evidence that communities, governments and organisations can use to make fair decisions.",
+      "lead": "To be announced", "methods": ["Policy analysis", "Indicator design", "Stakeholder engagement"], "tags": ["policy", "SDGs", "environmental justice"] }
+  ]
+}
